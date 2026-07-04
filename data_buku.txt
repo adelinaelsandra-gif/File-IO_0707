@@ -1,0 +1,10 @@
+Pemrograman 2;4
+Matematika;2
+Dongeng;3
+Bahasa Indonesia;5
+Bahasa Inggris;6
+Cerita;8
+Novel;9
+Gambar;3
+Tulis;4
+Membaca;4
